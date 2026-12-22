@@ -1,1 +1,18 @@
-# mes-jeux
+# Mes jeux
+
+Trois jeux de devinette en français, avec parties illimitées et mode hors ligne :
+
+- **Qui se cache ?** : personnages Marvel
+- **Il était un nom** : personnages Disney et Pixar
+- **Nom de sorcier** : personnages de Harry Potter
+
+Jeux de fan non officiels, sans lien avec les ayants droit. Aucune image ni aucun logo officiel.
+
+## Installer sur iPhone
+
+Ouvrir la page dans Safari, attendre « Prêt : les jeux marchent sans connexion », puis Partager > Sur l'écran d'accueil.
+
+## Modifier
+
+Les fiches sont dans le fichier `personnages.js` de chaque jeu ; le format est expliqué en haut du fichier.
+Après chaque modification, augmenter le numéro de version `V` au début de `sw.js`, sinon les téléphones gardent l'ancienne version.
