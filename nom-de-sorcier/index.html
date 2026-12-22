@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><title>Nom de sorcier</title>
 <meta name="claude:search" content="Jeu de devinette en français sur les personnages de Harry Potter et des Animaux fantastiques, dans le genre des jeux à indices comme Wordle. On propose un personnage, des cases colorées comparent genre, type, espèce, sang, maison, année, rôles, groupes et première œuvre. Parties illimitées, dix indices, trois niveaux, index complet. Fond corail et grande fenêtre arrondie.">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark"><meta name="darkreader-lock"><meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@700&family=Figtree:wght@400;600;800&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ff8f70,#4a1d2c);--ink:light-dark(#2a1238,#ffe9df);--card:light-dark(#fffaf8,#662b3d);--line:light-dark(#2a1238,#ff9f84);--pop:#b79bff;--miss:light-dark(#ffe3d9,#7a3a4c);--deep:light-dark(#ffb59f,#34131f)}
@@ -119,9 +119,9 @@ function close(){$('opts').hidden=true;$('q').setAttribute('aria-expanded','fals
 function mark(){[...$('opts').children].forEach((o,i)=>{o.setAttribute('aria-selected',i===at);if(i===at)o.scrollIntoView({block:'nearest'})});$('q').setAttribute('aria-activedescendant','o'+at)}
 function suggest(){const q=norm($('q').value);if(!q)return close();
   found=pool().filter(c=>!S.g.includes(c.n)&&(' '+c.s).includes(' '+q)||!S.g.includes(c.n)&&q.length>2&&c.s.includes(q)).sort((x,y)=>y.s.startsWith(q)-x.s.startsWith(q)||x.f-y.f).slice(0,40);at=0;
-  $('opts').replaceChildren(...(found.length?found.map((c,i)=>{const o=el('li');o.append(avatar(c),el('span',c.n));o.id='o'+i;o.setAttribute('role','option');o.onpointerdown=e=>e.preventDefault();o.onclick=()=>guess(c);return o}):[el('li','Aucun personnage à ce niveau')]));
+  $('opts').replaceChildren(...(found.length?found.map((c,i)=>{const o=el('li');o.append(avatar(c),el('span',c.n));o.id='o'+i;o.setAttribute('role','option');o.onmousedown=e=>e.preventDefault();o.onclick=()=>guess(c);return o}):[el('li','Aucun personnage à ce niveau')]));
   $('opts').hidden=false;$('q').setAttribute('aria-expanded','true');if(found.length)mark()}
-$('q').oninput=suggest;$('q').onfocus=suggest;$('q').onblur=close;
+$('q').oninput=suggest;$('q').onfocus=suggest;document.addEventListener('pointerdown',e=>{if(!$('combo').contains(e.target))close()});$('combo').addEventListener('focusout',e=>{if(e.relatedTarget&&!$('combo').contains(e.relatedTarget))close()});
 $('q').onkeydown=e=>{if(e.key==='Escape')return close();if(!found.length)return;
   if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();at=(at+(e.key==='ArrowDown'?1:-1)+found.length)%found.length;mark()}
   if(e.key==='Enter'){e.preventDefault();guess(found[at])}};

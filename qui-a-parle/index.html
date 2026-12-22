@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><title>Qui se cache ?</title>
 <meta name="claude:search" content="Jeu de devinette en français sur les personnages des films et séries Marvel (MCU, X-Men, Spider-Man et films Sony, anciens films), dans le genre des jeux à indices comme Wordle ou Marveldle. On propose un personnage, des cases colorées comparent genre, type, espèce, pouvoirs, origine, année, groupe et œuvre, et dix indices aident à trouver. Parties illimitées, trois niveaux, index complet des personnages. Chaque personnage a un badge à initiales, remplaçable par ses propres images. Fond lilas et grande bulle blanche.">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark"><meta name="darkreader-lock"><meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Figtree:wght@400;600;800&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#c4b0ff,#20143d);--ink:light-dark(#1d1233,#f3edff);--card:light-dark(#fff,#35255c);--line:light-dark(#1d1233,#8d78c9);--pop:#ff5a3c;--miss:light-dark(#e6e0f3,#493a70);--deep:light-dark(#aa92f5,#170d2e)}
@@ -120,9 +120,9 @@ function close(){$('opts').hidden=true;$('q').setAttribute('aria-expanded','fals
 function mark(){[...$('opts').children].forEach((o,i)=>{o.setAttribute('aria-selected',i===at);if(i===at)o.scrollIntoView({block:'nearest'})});$('q').setAttribute('aria-activedescendant','o'+at)}
 function suggest(){const q=norm($('q').value);if(!q)return close();
   found=pool().filter(c=>!S.g.includes(c.n)&&(' '+c.s).includes(' '+q)||!S.g.includes(c.n)&&q.length>2&&c.s.includes(q)).sort((x,y)=>y.s.startsWith(q)-x.s.startsWith(q)||x.f-y.f).slice(0,40);at=0;
-  $('opts').replaceChildren(...(found.length?found.map((c,i)=>{const o=el('li');o.append(avatar(c),el('span',c.n));o.id='o'+i;o.setAttribute('role','option');o.onpointerdown=e=>e.preventDefault();o.onclick=()=>guess(c);return o}):[el('li','Aucun personnage à ce niveau')]));
+  $('opts').replaceChildren(...(found.length?found.map((c,i)=>{const o=el('li');o.append(avatar(c),el('span',c.n));o.id='o'+i;o.setAttribute('role','option');o.onmousedown=e=>e.preventDefault();o.onclick=()=>guess(c);return o}):[el('li','Aucun personnage à ce niveau')]));
   $('opts').hidden=false;$('q').setAttribute('aria-expanded','true');if(found.length)mark()}
-$('q').oninput=suggest;$('q').onfocus=suggest;$('q').onblur=close;
+$('q').oninput=suggest;$('q').onfocus=suggest;document.addEventListener('pointerdown',e=>{if(!$('combo').contains(e.target))close()});$('combo').addEventListener('focusout',e=>{if(e.relatedTarget&&!$('combo').contains(e.relatedTarget))close()});
 $('q').onkeydown=e=>{if(e.key==='Escape')return close();if(!found.length)return;
   if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();at=(at+(e.key==='ArrowDown'?1:-1)+found.length)%found.length;mark()}
   if(e.key==='Enter'){e.preventDefault();guess(found[at])}};
