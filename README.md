@@ -1,6 +1,6 @@
 # Mes jeux
 
-Sept jeux de devinette en français, avec parties illimitées et mode hors ligne :
+Huit jeux de devinette en français, avec parties illimitées et mode hors ligne :
 
 - **Qui se cache ?** : personnages Marvel
 - **Il était un nom** : personnages Disney et Pixar
@@ -9,6 +9,7 @@ Sept jeux de devinette en français, avec parties illimitées et mode hors ligne
 - **À qui ce ki ?** : personnages de Dragon Ball
 - **Qui tient le labo ?** : personnages de Breaking Bad et Better Call Saul
 - **Qui s’évade ?** : personnages de Prison Break
+- **Qui a mis les voiles ?** : personnages de One Piece
 
 Jeux de fan non officiels, sans lien avec les ayants droit. Aucune image ni aucun logo officiel.
 
