@@ -24,7 +24,7 @@ input[type=text],input[type=search]{width:100%}button{font-weight:800;cursor:poi
 .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
 .combo{position:relative;z-index:5!important}
 #opts{position:absolute;left:0;right:0;top:54px;margin:0;padding:6px;list-style:none;max-height:300px;overflow:auto;background:var(--card);border:2px solid var(--line);border-radius:14px}
-#opts li{padding:11px 12px;border-radius:9px;cursor:pointer}#opts li[aria-selected=true]{background:var(--bg)}
+#opts li{padding:11px 12px;border-radius:9px;cursor:pointer}#opts li.off{cursor:default}#opts li.off .av{opacity:.5}#opts small{display:block;font-size:13px;line-height:1.3}#opts li[aria-selected=true]{background:var(--bg)}
 .set{display:flex;flex-wrap:wrap;gap:10px 28px;margin-bottom:24px}fieldset{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:6px;align-items:center}legend{font-weight:800;padding:0;margin-bottom:4px}
 .set label{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:2px solid var(--line);border-radius:22px;cursor:pointer}
 .set label:has(:checked){background:var(--ink);color:var(--bg);font-weight:600}.set input{accent-color:var(--pop);width:18px;height:18px;margin:0}
@@ -141,9 +141,14 @@ function draw(){
 let found=[],at=0;
 function close(){$('opts').hidden=true;$('q').setAttribute('aria-expanded','false');$('q').removeAttribute('aria-activedescendant');found=[]}
 function mark(){[...$('opts').children].forEach((o,i)=>{o.setAttribute('aria-selected',i===at);if(i===at)o.scrollIntoView({block:'nearest'})});$('q').setAttribute('aria-activedescendant','o'+at)}
+function masques(q){const nom=i=>$(i).parentNode.textContent.trim();
+  return all.filter(c=>(' '+c.s).includes(' '+q)&&!S.g.includes(c.n)&&(c.f>S.l||!S.k.includes(c.w.k))).sort((x,y)=>x.f-y.f).slice(0,3).map(c=>{
+    const m=[];if(c.f>S.l)m.push(`niveau « ${nom('l'+c.f)} »`);if(!S.k.includes(c.w.k))m.push(`œuvres « ${nom(c.w.k)} »`);
+    const o=el('li',null,'off'),t=el('span',c.n);t.append(el('small',`Masqué par tes réglages : ${m.join(' et ')}`));o.append(avatar(c),t);o.setAttribute('role','option');o.setAttribute('aria-disabled','true');o.onmousedown=e=>e.preventDefault();return o})}
 function suggest(){const q=norm($('q').value);if(!q)return close();
   found=pool().filter(c=>!S.g.includes(c.n)&&(' '+c.s).includes(' '+q)||!S.g.includes(c.n)&&q.length>1&&c.s.replace(/ /g,'').includes(q.replace(/ /g,''))).sort((x,y)=>y.s.startsWith(q)-x.s.startsWith(q)||x.f-y.f).slice(0,40);at=0;
-  $('opts').replaceChildren(...(found.length?found.map((c,i)=>{const o=el('li');o.append(avatar(c),el('span',c.n));o.id='o'+i;o.setAttribute('role','option');o.onmousedown=e=>e.preventDefault();o.onclick=()=>guess(c);return o}):[el('li','Aucun personnage à ce niveau')]));
+  $('opts').replaceChildren(...(found.length?found.map((c,i)=>{const o=el('li');o.append(avatar(c),el('span',c.n));o.id='o'+i;o.setAttribute('role','option');o.onmousedown=e=>e.preventDefault();o.onclick=()=>guess(c);return o}):[]),...masques(q));
+  if(!$('opts').children.length)$('opts').append(el('li',all.some(c=>S.g.includes(c.n)&&(' '+c.s).includes(' '+q))?'Déjà proposé':'Aucun personnage trouvé'));
   $('opts').hidden=false;place();$('q').setAttribute('aria-expanded','true');if(found.length)mark()}
 $('q').oninput=suggest;$('q').onfocus=suggest;document.addEventListener('pointerdown',e=>{if(!$('combo').contains(e.target))close()});$('combo').addEventListener('focusout',e=>{if(e.relatedTarget&&!$('combo').contains(e.relatedTarget))close()});
 $('q').onkeydown=e=>{if(e.key==='Escape')return close();if(!found.length)return;
