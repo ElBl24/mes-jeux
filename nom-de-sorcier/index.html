@@ -102,6 +102,7 @@ try{const o=JSON.parse(localStorage.getItem(KEY)||'null');if(o){S={...S,...o};S.
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
 const pool=()=>all.filter(c=>c.f<=S.l&&S.k.includes(c.w.k));
 function start(){
+  while(!pool().length&&S.l<3)S.l++;
   const p=pool(),recent=S.old.slice(-Math.floor(p.length/2));let r=p.filter(c=>!recent.includes(c.n));if(!r.length)r=p;
   S.ans=r[Math.floor(Math.random()*r.length)].n;S.old=[...S.old,S.ans].slice(-400);S.g=[];S.h=0;S.end='';$('q').value='';close();draw()}
 function finish(how){S.end=how;if(how==='win'){S.won++;S.run++;S.best=Math.max(S.best,S.run)}else S.run=0}
