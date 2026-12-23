@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><title>À qui ce ki ?</title>
-<meta name="claude:search" content="Jeu de devinette en français sur les personnages de Dragon Ball, Z, GT, Super, Daima et des films, dans le genre des jeux à indices comme Wordle. On propose un personnage, des cases colorées comparent genre, type, espèce, origine, transformation, année, rôles, groupes et première saga. Parties illimitées, dix indices, trois niveaux, index complet. Fond rose et rangée de sept boules.">
+<meta name="claude:search" content="Jeu de devinette en français sur les personnages de Dragon Ball, Z, GT, Super, Daima, des films, du manga et des jeux, dans le genre des jeux à indices comme Wordle. On propose un personnage, des cases colorées comparent genre, type, espèce, origine, transformation, année, rôles, groupes et première saga. Parties illimitées, dix indices, trois niveaux, index complet. Fond rose et rangée de sept boules.">
 <meta name="color-scheme" content="light dark"><meta name="darkreader-lock"><meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Figtree:wght@400;600;800&display=swap">
 <style>
@@ -72,7 +72,7 @@ body:not(.menu) main>*{flex:none}body:not(.menu) #board{flex:1 1 0;overflow-y:au
 <div class="combo" id="combo"><input type="text" id="q" role="combobox" aria-expanded="false" aria-controls="opts" aria-label="Nom d'un personnage" placeholder="Tape un nom de personnage" autocomplete="off" spellcheck="false"><ul id="opts" role="listbox" hidden></ul></div>
 <div class="row"><button id="hint"></button><button id="quit">Réponse</button><button id="new" class="go">Nouvelle partie</button></div><section id="known" hidden><h2>Déjà trouvé</h2><dl id="found"></dl></section><dl id="clues"></dl></section>
 <div class="set"><fieldset id="lvl"><legend>Niveau</legend><label><input type="radio" name="l" id="l1" value="1">Célèbres</label><label><input type="radio" name="l" id="l2" value="2">Connus</label><label><input type="radio" name="l" id="l3" value="3">Tous</label></fieldset>
-<fieldset id="typ"><legend>Œuvres</legend><label><input type="checkbox" id="db">Dragon Ball</label><label><input type="checkbox" id="z">Dragon Ball Z</label><label><input type="checkbox" id="gt">GT</label><label><input type="checkbox" id="super">Super</label><label><input type="checkbox" id="daima">Daima</label><label><input type="checkbox" id="film">Films</label></fieldset></div>
+<fieldset id="typ"><legend>Œuvres</legend><label><input type="checkbox" id="db">Dragon Ball</label><label><input type="checkbox" id="z">Dragon Ball Z</label><label><input type="checkbox" id="gt">GT</label><label><input type="checkbox" id="super">Super</label><label><input type="checkbox" id="daima">Daima</label><label><input type="checkbox" id="film">Films</label><label><input type="checkbox" id="manga">Manga Super</label><label><input type="checkbox" id="heroes">Heroes et jeux</label></fieldset></div>
 <p class="key"><span style="--c:#36b368">Identique</span><span style="--c:#ffbf3d">Proche : un rôle ou un groupe en commun, même série ou un an d'écart</span><span style="--c:var(--miss)">Différent</span></p>
 <section id="board" aria-label="Tes propositions"></section>
 </main>
@@ -89,8 +89,8 @@ for(const l of BASE.trim().split('\n')){
   if(l.startsWith('# ')){const [t,y,k]=l.slice(2).split(';');works.push(w={t,y:+y,k,c:[]});continue}
   const [n,g,c,e,or,tr,p,gr,f]=l.split(';'),o={n,g:G[g],c:C[c],e,or,tr:tr==='o'?'Oui':'Non',p:p.split('+').map(x=>P[x]),gr:gr.split('+'),f:+f,w,s:norm(n)};all.push(o);w.c.push(o)}
 const by=new Map(all.map(c=>[c.n,c])),KEY='a-qui-ce-ki';
-let S={l:1,k:['db','z','gt','super','daima','film'],won:0,run:0,best:0,ans:'',g:[],h:0,end:'',old:[]};
-try{const o=JSON.parse(localStorage.getItem(KEY)||'null');if(o){S={...S,...o};S.g=S.g.filter(n=>by.has(n))}}catch{}
+let S={l:1,k:['db','z','gt','super','daima','film','manga','heroes'],v:2,won:0,run:0,best:0,ans:'',g:[],h:0,end:'',old:[]};
+try{const o=JSON.parse(localStorage.getItem(KEY)||'null');if(o){S={...S,...o};if(!o.v)S.k=[...o.k,'manga','heroes'];S.g=S.g.filter(n=>by.has(n))}}catch{}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
 const pool=()=>all.filter(c=>c.f<=S.l&&S.k.includes(c.w.k));
 function start(){
@@ -114,7 +114,7 @@ function avatar(c){const e=el('span',null,'av '+(c?{'Méchant':'v','Allié':'a',
   if(pics.has(c.n)){const i=el('img');i.alt='';i.src=pics.get(c.n);e.append(i)}
   else{const m=c.n.split(' / ')[0].replace(/\(.*/,'').split(/[^\p{L}\d]+/u).filter(x=>x&&!/^(l|le|la|de|des|du|d)$/i.test(x));e.textContent=(m.length>1?m[0][0]+m[m.length-1][0]:m[0].slice(0,2)).toUpperCase()}
   return e}
-const kind={db:'Dragon Ball',z:'Dragon Ball Z',gt:'GT',super:'Super',daima:'Daima',film:'Films'};
+const kind={db:'Dragon Ball',z:'Dragon Ball Z',gt:'GT',super:'Super',daima:'Daima',film:'Films',manga:'Manga Super',heroes:'Heroes et jeux'};
 function draw(){
   const a=by.get(S.ans),n=S.g.length,s=n>1?'s':'';
   document.body.classList.toggle('joue',n>0||!!S.end);document.body.classList.toggle('fin',!!S.end);
