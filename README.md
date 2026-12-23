@@ -2,7 +2,7 @@
 
 Huit jeux de devinette en français, avec parties illimitées et mode hors ligne :
 
-- **Qui se cache ?** : personnages Marvel
+- **Bas les masques !** : personnages Marvel
 - **Il était un nom** : personnages Disney et Pixar
 - **Nom de sorcier** : personnages de Harry Potter
 - **Qui est au volant ?** : personnages de Fast and Furious
