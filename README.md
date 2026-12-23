@@ -1,12 +1,13 @@
 # Mes jeux
 
-Cinq jeux de devinette en français, avec parties illimitées et mode hors ligne :
+Six jeux de devinette en français, avec parties illimitées et mode hors ligne :
 
 - **Qui se cache ?** : personnages Marvel
 - **Il était un nom** : personnages Disney et Pixar
 - **Nom de sorcier** : personnages de Harry Potter
 - **Qui est au volant ?** : personnages de Fast and Furious
 - **À qui ce ki ?** : personnages de Dragon Ball
+- **Qui tient le labo ?** : personnages de Breaking Bad et Better Call Saul
 
 Jeux de fan non officiels, sans lien avec les ayants droit. Aucune image ni aucun logo officiel.
 
