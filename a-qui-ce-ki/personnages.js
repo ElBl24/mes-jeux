@@ -12,42 +12,42 @@ Oolong;H;a;Animal;Terre;o;ci;Entourage de Goku;1
 Yamcha;H;h;Humain;Terre;n;gu+vo;Guerriers Z+École de la Tortue;1
 Plume / Puar;N;a;Animal;Terre;o;ci;Entourage de Goku;1
 Tortue Géniale / Kamé Sennin / Muten Roshi;H;a;Humain;Terre;o;ma+gu;École de la Tortue;1
-Umigamé / La Tortue;H;a;Animal;Terre;n;ci;École de la Tortue;1
+Umigamé / La Tortue;H;a;Animal;Terre;n;ci;École de la Tortue;2
 Chichi;F;a;Humain;Terre;n;gu+fa;Famille Son;1
-Gyumao;H;a;Humain;Terre;n;ro+fa;Famille Son+École de la Tortue;1
+Gyumao;H;a;Humain;Terre;n;ro+fa;Famille Son+École de la Tortue;2
 Pilaf;H;n;Démon;Terre;n;ro;Bande de Pilaf;1
-Shu;H;n;Animal;Terre;n;so;Bande de Pilaf;1
-Mai;F;n;Humain;Terre;n;so;Bande de Pilaf;1
+Shu;H;n;Animal;Terre;n;so;Bande de Pilaf;2
+Mai;F;n;Humain;Terre;n;so;Bande de Pilaf;2
 Shenron;H;a;Dragon;Terre;n;mg+di;Dragons sacrés;1
-Grand-père Gohan;H;a;Humain;Terre;n;ma+fa;Famille Son+École de la Tortue;1
+Grand-père Gohan;H;a;Humain;Terre;n;ma+fa;Famille Son+École de la Tortue;2
 Le chef des lapins;H;v;Animal;Terre;n;vo+mg;Aucun;3
 Pochawompa;F;a;Humain;Terre;n;fa;Village d'Aru;3
 Sherman Priest;H;a;Humain;Terre;n;ci;Village d'Aru;3
 # DB : 21e tournoi;1986;db
 Krilin;H;h;Humain;Terre;n;gu;Guerriers Z+École de la Tortue;1
-Lunch;F;a;Humain;Terre;o;vo+ci;Entourage de Goku;1
+Lunch;F;a;Humain;Terre;o;vo+ci;Entourage de Goku;2
 Nam;H;a;Humain;Terre;n;gu;Aucun;3
 Giran;H;n;Animal;Terre;n;gu;Aucun;3
 Bactérie;H;n;Humain;Terre;n;gu;Aucun;3
 Ranfan;F;n;Humain;Terre;n;gu;Aucun;3
 Le présentateur du tournoi;H;a;Humain;Terre;n;me;Aucun;3
 # DB : Ruban Rouge;1986;db
-Commandant Red;H;v;Humain;Terre;n;so+ro;Ruban Rouge;1
+Commandant Red;H;v;Humain;Terre;n;so+ro;Ruban Rouge;2
 Adjudant Black;H;v;Humain;Terre;n;so;Ruban Rouge;3
-Général Blue;H;v;Humain;Terre;n;so+gu;Ruban Rouge;1
+Général Blue;H;v;Humain;Terre;n;so+gu;Ruban Rouge;2
 Général White;H;v;Humain;Terre;n;so;Ruban Rouge;3
 Colonel Silver;H;v;Humain;Terre;n;so;Ruban Rouge;3
 Colonel Violet;F;v;Humain;Terre;n;so+vo;Ruban Rouge;3
 Sergent Metallic;H;v;Cyborg;Terre;n;so;Ruban Rouge;3
 Ninja Murasaki;H;v;Humain;Terre;n;so+as;Ruban Rouge;3
-C-8 / Octave;H;a;Cyborg;Terre;n;gu;Ruban Rouge;1
+C-8 / Octave;H;a;Cyborg;Terre;n;gu;Ruban Rouge;2
 Suno;F;a;Humain;Terre;n;ci;Village de Jingle;3
 Aralé Norimaki;F;a;Cyborg;Terre;n;ci;Village Pingouin;2
 Tao Pai Pai;H;v;Humain;Terre;n;as+gu;École de la Grue;1
 Bora;H;a;Humain;Terre;n;gu+fa;Gardiens de la tour Karin;3
-Upa;H;a;Humain;Terre;n;fa;Gardiens de la tour Karin;1
+Upa;H;a;Humain;Terre;n;fa;Gardiens de la tour Karin;2
 Maître Karin;H;a;Animal;Terre;n;ma+di;Gardiens de la tour Karin;1
-Dr Brief;H;a;Humain;Terre;n;sc+fa;Famille Brief+Capsule Corp;1
+Dr Brief;H;a;Humain;Terre;n;sc+fa;Famille Brief+Capsule Corp;2
 Mme Brief;F;a;Humain;Terre;n;fa;Famille Brief;3
 Capitaine Yellow;H;v;Animal;Terre;n;so;Ruban Rouge;3
 Capitaine Dark;H;v;Humain;Terre;n;so;Ruban Rouge;3
@@ -58,7 +58,7 @@ Gatchan;N;a;Ange;Terre;n;ci;Village Pingouin;3
 Midori Yamabuki;F;a;Humain;Terre;n;ci;Village Pingouin;3
 Taro Soramame;H;a;Humain;Terre;n;ci;Village Pingouin;3
 # DB : Baba la voyante;1987;db
-Baba la voyante;F;a;Humain;Terre;n;mg;Aucun;1
+Baba la voyante;F;a;Humain;Terre;n;mg;Aucun;2
 Dracula Man;H;n;Démon;Terre;o;gu;Combattants de Baba;3
 L'homme invisible;H;n;Humain;Terre;n;gu;Combattants de Baba;3
 La momie;H;n;Démon;Terre;n;gu;Combattants de Baba;3
@@ -66,14 +66,14 @@ Akkuman;H;n;Démon;Monde des démons;n;gu;Combattants de Baba;3
 # DB : 22e tournoi;1987;db
 Ten Shin Han;H;h;Humain;Terre;n;gu;Guerriers Z+École de la Grue;1
 Chaozu;H;h;Humain;Terre;n;gu+mg;Guerriers Z+École de la Grue;1
-Tsuru Sennin / Maître des Grues;H;v;Humain;Terre;n;ma+gu;École de la Grue;1
+Tsuru Sennin / Maître des Grues;H;v;Humain;Terre;n;ma+gu;École de la Grue;2
 Pamput;H;n;Humain;Terre;n;gu;Aucun;3
 L'homme-loup;H;n;Animal;Terre;o;gu;Aucun;3
 Roi Chappa;H;n;Humain;Terre;n;gu;Aucun;3
 InoShikaCho;N;n;Animal;Terre;n;vo;Aucun;3
 # DB : Piccolo Daimao;1988;db
 Piccolo Daimao;H;v;Namek;Terre;o;ro+gu;Clan de Piccolo;1
-Tambourine;H;v;Démon;Terre;n;gu+as;Clan de Piccolo;1
+Tambourine;H;v;Démon;Terre;n;gu+as;Clan de Piccolo;2
 Cymbal;H;v;Démon;Terre;n;gu;Clan de Piccolo;3
 Drum;H;v;Démon;Terre;n;gu;Clan de Piccolo;3
 Piano;H;v;Démon;Terre;n;ci;Clan de Piccolo;3
@@ -91,10 +91,10 @@ Raditz;H;v;Saiyan;Planète Vegeta;o;gu+so;Famille Son+Armée de Freezer;1
 Nappa;H;v;Saiyan;Planète Vegeta;o;gu+so;Armée de Freezer;1
 Vegeta;H;n;Saiyan;Planète Vegeta;o;gu+ro;Guerriers Z+Famille Brief+Armée de Freezer;1
 Kaïo du Nord / Maître Kaïo;H;a;Divinité;Au-delà;n;di+ma;Kaïos;1
-Bubbles;H;a;Animal;Au-delà;n;ci;Kaïos;1
+Bubbles;H;a;Animal;Au-delà;n;ci;Kaïos;2
 Gregory;N;a;Animal;Au-delà;n;ci;Kaïos;3
 Le roi Enma;H;a;Démon;Au-delà;n;di;Aucun;2
-Saibaman;N;v;Alien;Inconnue;n;so;Armée de Freezer;1
+Saibaman;N;v;Alien;Inconnue;n;so;Armée de Freezer;2
 Princesse Serpent;F;n;Démon;Au-delà;o;ro;Aucun;3
 Le fermier au fusil;H;a;Humain;Terre;n;ci;Aucun;2
 Pigero;H;a;Humain;Terre;n;vo;Aucun;3
@@ -112,9 +112,9 @@ Appule;H;v;Alien;Inconnue;n;so;Armée de Freezer;3
 Dendé;H;a;Namek;Namek;n;di+mg;Namekiens+Palais de Dieu;1
 Cargo;H;a;Namek;Namek;n;fa;Namekiens;3
 Moori;H;a;Namek;Namek;n;ro;Namekiens;3
-Grand Chef des Nameks / Guru;H;a;Namek;Namek;n;ro+mg;Namekiens;1
-Nail;H;a;Namek;Namek;n;gu;Namekiens;1
-Porunga;H;a;Dragon;Namek;n;mg+di;Dragons sacrés;1
+Grand Chef des Nameks / Guru;H;a;Namek;Namek;n;ro+mg;Namekiens;2
+Nail;H;a;Namek;Namek;n;gu;Namekiens;2
+Porunga;H;a;Dragon;Namek;n;mg+di;Dragons sacrés;2
 Raiti;H;n;Alien;Inconnue;o;ci;Faux Nameks;3
 Zaacro;H;n;Alien;Inconnue;o;ci;Faux Nameks;3
 Tsuno;H;a;Namek;Namek;n;ro;Namekiens;3
@@ -132,15 +132,15 @@ Salt;H;v;Démon;Monde des démons;n;gu;Quatre Rois de Garlic;3
 # DBZ : Commando Ginyu;1990;z
 Commandant Ginyu;H;v;Alien;Inconnue;n;so+gu;Commando Ginyu+Armée de Freezer;1
 Reecoom;H;v;Alien;Inconnue;n;so+gu;Commando Ginyu+Armée de Freezer;1
-Barta;H;v;Alien;Inconnue;n;so+gu;Commando Ginyu+Armée de Freezer;1
-Jeece;H;v;Alien;Inconnue;n;so+gu;Commando Ginyu+Armée de Freezer;1
-Guldo;H;v;Alien;Inconnue;n;so+gu+mg;Commando Ginyu+Armée de Freezer;1
-Roi Vegeta;H;n;Saiyan;Planète Vegeta;o;ro+gu;Famille royale saiyanne;1
+Barta;H;v;Alien;Inconnue;n;so+gu;Commando Ginyu+Armée de Freezer;2
+Jeece;H;v;Alien;Inconnue;n;so+gu;Commando Ginyu+Armée de Freezer;2
+Guldo;H;v;Alien;Inconnue;n;so+gu+mg;Commando Ginyu+Armée de Freezer;2
+Roi Vegeta;H;n;Saiyan;Planète Vegeta;o;ro+gu;Famille royale saiyanne;2
 # DBZ : Trunks du futur;1991;z
-Roi Cold;H;v;Race de Freezer;Inconnue;n;ro+gu;Armée de Freezer+Famille de Freezer;1
+Roi Cold;H;v;Race de Freezer;Inconnue;n;ro+gu;Armée de Freezer+Famille de Freezer;2
 Trunks du futur / Mirai Trunks;H;h;Hybride Saiyan;Futur alternatif;o;gu;Guerriers Z+Famille Brief;1
 # DBZ : Cyborgs;1992;z
-C-19;H;v;Cyborg;Terre;n;gu;Cyborgs du Dr Gero;1
+C-19;H;v;Cyborg;Terre;n;gu;Cyborgs du Dr Gero;2
 C-20 / Dr Gero;H;v;Cyborg;Terre;n;sc;Cyborgs du Dr Gero+Ruban Rouge;1
 C-17;H;n;Cyborg;Terre;n;gu;Cyborgs du Dr Gero+Équipe de l'univers 7;1
 C-18;F;n;Cyborg;Terre;n;gu;Cyborgs du Dr Gero+Famille de Krilin+Équipe de l'univers 7;1
@@ -151,7 +151,7 @@ Cell;H;v;Bio-cyborg;Futur alternatif;o;gu;Cyborgs du Dr Gero;1
 Mr. Satan / Hercule;H;a;Humain;Terre;n;gu+me;Famille de Satan;1
 Caroni;H;n;Humain;Terre;n;gu;Élèves de Satan;3
 Pirozhki;H;n;Humain;Terre;n;gu;Élèves de Satan;3
-Cell Junior;N;v;Bio-cyborg;Terre;n;gu;Cyborgs du Dr Gero;1
+Cell Junior;N;v;Bio-cyborg;Terre;n;gu;Cyborgs du Dr Gero;2
 Miss Piiza;F;a;Humain;Terre;n;me;Élèves de Satan;3
 Jimmy Firecracker;H;a;Humain;Terre;n;me;Aucun;3
 Lime;F;a;Humain;Terre;n;ci;Aucun;3
@@ -171,9 +171,9 @@ Froug;H;a;Alien;Au-delà;n;gu;Combattants de l'au-delà;3
 # DBZ : Buu;1993;z
 Son Goten / Sangoten;H;h;Hybride Saiyan;Terre;o;gu+fa;Famille Son+Guerriers Z;1
 Videl;F;a;Humain;Terre;n;gu+fa;Famille de Satan+Famille Son;1
-Marron;F;a;Humain;Terre;n;fa;Famille de Krilin;1
+Marron;F;a;Humain;Terre;n;fa;Famille de Krilin;2
 Shin / Kaïoshin de l'Est;H;a;Divinité;Planète des Kaïoshins;o;di;Kaïoshins;1
-Kibito;H;a;Divinité;Planète des Kaïoshins;o;di+gu;Kaïoshins;1
+Kibito;H;a;Divinité;Planète des Kaïoshins;o;di+gu;Kaïoshins;2
 Spopovitch;H;v;Humain;Terre;n;gu;Forces de Babidi;2
 Yamu;H;v;Humain;Terre;n;gu;Forces de Babidi;3
 Babidi;H;v;Magicien;Inconnue;n;mg;Forces de Babidi;1
@@ -188,11 +188,11 @@ Super Buu;H;v;Majin;Inconnue;o;gu+mg;Aucun;1
 Kid Buu / Petit Buu;H;v;Majin;Inconnue;o;gu+mg;Aucun;1
 Gotenks;H;h;Fusion;Terre;o;gu;Guerriers Z+Fusions;1
 Vegeto;H;h;Fusion;Inconnue;o;gu;Guerriers Z+Fusions;1
-Doyen des Kaïoshins;H;a;Divinité;Planète des Kaïoshins;o;di+mg;Kaïoshins;1
+Doyen des Kaïoshins;H;a;Divinité;Planète des Kaïoshins;o;di+mg;Kaïoshins;2
 Bee;H;a;Animal;Terre;n;ci;Famille de Satan;3
 Pan;F;h;Hybride Saiyan;Terre;n;gu+fa;Famille Son+Famille de Satan;1
-Bra / Bulla;F;a;Hybride Saiyan;Terre;n;fa;Famille Brief;1
-Oob / Uub;H;a;Humain;Terre;o;gu;Élèves de Goku;1
+Bra / Bulla;F;a;Hybride Saiyan;Terre;n;fa;Famille Brief;2
+Oob / Uub;H;a;Humain;Terre;o;gu;Élèves de Goku;2
 Killa;H;n;Humain;Terre;n;gu;Aucun;3
 Jewel;H;n;Humain;Terre;n;gu;Aucun;3
 Mighty Mask;H;n;Humain;Terre;n;gu;Aucun;3
