@@ -16,9 +16,10 @@ Jeux de fan non officiels, sans lien avec les ayants droit. Aucune image ni aucu
 
 ## Installer sur iPhone
 
-Ouvrir la page dans Safari, attendre « Prêt : les jeux marchent sans connexion », puis Partager > Sur l'écran d'accueil.
+Ouvrir la page dans Safari, attendre « Prêt hors ligne », puis Partager > Sur l'écran d'accueil.
 
 ## Modifier
 
 Les fiches sont dans le fichier `personnages.js` de chaque jeu ; le format est expliqué en haut du fichier.
 Après chaque modification, augmenter le numéro de version `V` au début de `sw.js`, sinon les téléphones gardent l'ancienne version.
+`commun.css` et `commun.js` sont partagés par tous les jeux (polices, animations, mise à jour automatique). Licences des polices : `polices/LICENCES.txt`.

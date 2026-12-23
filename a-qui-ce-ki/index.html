@@ -2,7 +2,6 @@
 <html lang="fr"><head><meta charset="utf-8"><title>À qui ce ki ?</title>
 <meta name="claude:search" content="Jeu de devinette en français sur les personnages de Dragon Ball, Z, GT, Super, Daima, des films, du manga et des jeux, dans le genre des jeux à indices comme Wordle. On propose un personnage, des cases colorées comparent genre, type, espèce, origine, transformation, année, rôles, groupes et première saga. Parties illimitées, dix indices, trois niveaux, index complet. Fond rose et rangée de sept boules.">
 <meta name="color-scheme" content="light dark"><meta name="darkreader-lock"><meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Figtree:wght@400;600;800&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffa6cf,#451733);--ink:light-dark(#33102a,#ffeef7);--card:light-dark(#fff,#6b2a51);--line:light-dark(#33102a,#e08dba);--pop:#5cc8f2;--miss:light-dark(#fbe3ef,#803a64);--deep:light-dark(#ffc6e0,#330e25)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -70,7 +69,7 @@ main,.in{max-width:1240px}main{display:grid;grid-template-columns:220px minmax(0
 main>*{grid-column:2}main>header{grid-column:1/-1}main>.set{grid-column:1;grid-row:2/span 3;position:sticky;top:16px;flex-direction:column;flex-wrap:nowrap;gap:20px;margin:0}
 .set fieldset{flex-direction:column;align-items:stretch}
 }
-</style><link rel="manifest" href="../manifest.webmanifest"><link rel="apple-touch-icon" href="../icone-180.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="C’est qui ?"></head><body>
+</style><link rel="stylesheet" href="../commun.css"><meta name="theme-color" media="(prefers-color-scheme:light)" content="#ffa6cf"><meta name="theme-color" media="(prefers-color-scheme:dark)" content="#451733"><link rel="manifest" href="../manifest.webmanifest"><link rel="apple-touch-icon" href="../icone-180.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="C’est qui ?"></head><body>
 <main>
 <header><a href="../index.html" aria-label="Tous les jeux" style="flex:none;display:grid;place-items:center;width:32px;height:44px;color:inherit;font-size:30px;font-weight:800;text-decoration:none">‹</a><h1>À qui ce ki ?</h1><dl class="score"><div><dt>Trouvés</dt><dd id="won">0</dd></div><div><dt>Série</dt><dd id="run">0</dd></div><div><dt>Record</dt><dd id="best">0</dd></div></dl><button id="menu" aria-expanded="false">Menu</button></header>
 <section class="bubble"><div class="who"><span id="face"></span><div><p id="msg" aria-live="polite"></p><p id="sub"></p></div></div>
@@ -180,4 +179,4 @@ $('files').onchange=async e=>{const fs=[...e.target.files],bad=[];let ok=0;e.tar
 $('clr').onclick=()=>{for(const u of pics.values())URL.revokeObjectURL(u);pics.clear();if(db)store('readwrite').clear();repaint();$('imgs').textContent='Tes images ont été retirées.'};
 by.has(S.ans)?draw():start();
 }
-</script></body></html>
+</script><script src="../commun.js"></script></body></html>
