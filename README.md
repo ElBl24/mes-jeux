@@ -12,6 +12,11 @@ Neuf jeux de devinette en français, avec parties illimitées et mode hors ligne
 - **Qui a mis les voiles ?** : personnages de One Piece
 - **Nom d’un ninja !** : personnages de Naruto et Boruto
 
+Et un jeu de géographie, qui a besoin d'internet :
+
+- **SavonGuessr** : retrouver sur la carte où une photo de rue a été prise, uniquement à Savonnières (37).
+  Photos [Panoramax](https://panoramax.fr), cartes IGN, sans clé ni compte. Licences des bibliothèques : `savonguessr/LICENCES.txt`.
+
 Jeux de fan non officiels, sans lien avec les ayants droit. Aucune image ni aucun logo officiel.
 
 ## Installer sur iPhone
