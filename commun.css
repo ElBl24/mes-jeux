@@ -9,6 +9,7 @@
 @font-face{font-family:"Black Ops One";src:url(polices/black-ops-one.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Chicle";src:url(polices/chicle.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Bangers";src:url(polices/bangers.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Overpass";src:url(polices/overpass.woff2) format("woff2");font-weight:900;font-display:swap}
 *{-webkit-tap-highlight-color:transparent}
 html{-webkit-text-size-adjust:100%}
 button,a,label,#opts li{touch-action:manipulation}

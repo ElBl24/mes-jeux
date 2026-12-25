@@ -19,4 +19,5 @@ function fete(){const c=['#36b368','#ffbf3d','#ff5a3c','#6db9ff','#ffa6cf'],l=in
   for(let i=0;i<36;i++){const p=document.createElement('i');p.className='piece';p.style.cssText=`left:${l/2}px;top:${h*.3}px;background:${c[i%c.length]}`;document.body.append(p);
     const x=(Math.random()-.5)*Math.min(l,700),y=-80-Math.random()*h*.2;
     p.animate([{transform:'none',opacity:1},{transform:`translate(${x*.7}px,${y}px) rotate(${x}deg)`,opacity:1,offset:.35,easing:'ease-in'},{transform:`translate(${x}px,${h*.6}px) rotate(${x*4}deg)`,opacity:0}],{duration:1100+Math.random()*700,easing:'ease-out'}).onfinish=()=>p.remove()}}
+window.fete=()=>{if(!calme)fete()};
 }
