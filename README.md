@@ -16,7 +16,7 @@ Et deux jeux de géographie, qui ont besoin d'internet :
 
 - **SavonGuessr** : retrouver sur la carte où une photo de rue a été prise, uniquement à Savonnières (37).
   Photos [Panoramax](https://panoramax.fr), cartes IGN, sans clé ni compte. Licences des bibliothèques : `savonguessr/LICENCES.txt`.
-- **T’es où ?** : retrouver un lieu de Langres ou des villages autour à partir d’une photo. Photos [Panoramax](https://panoramax.fr) (CC BY-SA 4.0), cartes © IGN, bibliothèque Leaflet
+- **T’es où ?** : retrouver un lieu de Langres ou des villages autour à partir d’une photo. Photos [Panoramax](https://panoramax.fr) (CC BY-SA 4.0), cartes © IGN. Même interface que SavonGuessr, dont il utilise les bibliothèques (`savonguessr/`)
 
 Jeux de fan non officiels, sans lien avec les ayants droit. Aucune image ni aucun logo officiel.
 
